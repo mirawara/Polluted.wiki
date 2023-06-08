@@ -1,4 +1,4 @@
-Welcome to the Polluted wiki!
+Welcome to the Polluted wiki! 
 
 App documentation: [polluted.pdf](https://github.com/mirawara/Polluted/files/11691995/polluted.pdf)
 
